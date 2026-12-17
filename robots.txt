@@ -1,0 +1,3 @@
+# The episodes are drafts. Keep search engines away from the audio files.
+User-agent: *
+Disallow: /audio/
